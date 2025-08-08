@@ -1,0 +1,6 @@
+cl\kibernumacademy\modular\hooks\DriverHolder.class
+cl\kibernumacademy\modular\hooks\Hooks.class
+cl\kibernumacademy\modular\pages\FichaClinicaPage.class
+cl\kibernumacademy\modular\steps\LoginSteps.class
+cl\kibernumacademy\modular\RunCucumberTest.class
+cl\kibernumacademy\modular\pages\LoginPage.class
