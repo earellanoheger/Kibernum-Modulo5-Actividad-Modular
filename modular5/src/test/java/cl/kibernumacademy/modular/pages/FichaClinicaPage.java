@@ -17,7 +17,7 @@ public class FichaClinicaPage{
     private By recordMessage = By.id("record-message");
 
     // retornar driver web
-    private FichaClinicaPage() {
+    public FichaClinicaPage() {
         this.driver =  DriverHolder.get();
     }
 
@@ -25,9 +25,9 @@ public class FichaClinicaPage{
         driver.findElement(nombreField).clear();
         driver.findElement(nombreField).sendKeys(nombre);
     }
-    public void ingresarDiagnostico(String nombre){
-        driver.findElement(nombreField).clear();
-        driver.findElement(nombreField).sendKeys(nombre);
+    public void ingresarDiagnostico(String diagnostico){
+        driver.findElement(diagnosticoField).clear();
+        driver.findElement(diagnosticoField).sendKeys(diagnostico);
     }
     public void ingresarEdad(String edad){
         driver.findElement(edadField).clear();

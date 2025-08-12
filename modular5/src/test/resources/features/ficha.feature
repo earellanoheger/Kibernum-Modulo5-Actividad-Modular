@@ -6,10 +6,10 @@ Feature: Carga de ficha clínica
 
   Scenario: Ingresar datos de ficha clínica
     Given que estoy logueado como médico
-    When ingreso los siguientes datos de la ficha:
+    When ingreso los siguientes datos de la ficha
       | campo       | valor               |
       | nombre      | Juan Pérez           |
       | diagnostico | Gripe                |
       | edad        | 30                   |
       | tratamiento | Paracetamol 500mg    |
-    Then debería ver el mensaje "Ficha guardada con éxito"
+    Then debería visualizar el mensaje "Ficha registrada con éxito."

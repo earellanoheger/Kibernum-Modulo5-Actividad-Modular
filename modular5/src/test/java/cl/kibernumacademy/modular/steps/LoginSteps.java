@@ -2,22 +2,15 @@ package cl.kibernumacademy.modular.steps;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import org.junit.jupiter.api.Assertions;
-
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
-
 import cl.kibernumacademy.modular.pages.LoginPage;
-import io.cucumber.java.After;
-import io.cucumber.java.Before;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;
-import io.github.bonigarcia.wdm.WebDriverManager;
 import io.cucumber.java.en.Then;
 
 public class LoginSteps {
     LoginPage loginPage;
+
+    // Historia de Usuario numero 1
 
     @Given("que estoy en la página de login")
     public void que_estoy_en_la_página_de_login(){
